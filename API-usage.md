@@ -82,4 +82,4 @@ public class Example extends JavaPlugin
 	}
 }
 ```
-**last but not least in this situation we have added both regular and a player name argument, the api will start with the regular arguments first if there is not any matching arguments then and only then will start looking into players names**
+**last but not least in this situation we have added both regular and a player name argument, the api will start with the regular arguments first if there is not any matching arguments then and only then will start looking into player names**
