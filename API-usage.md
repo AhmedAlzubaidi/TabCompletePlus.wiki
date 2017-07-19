@@ -59,7 +59,7 @@ public class Example extends JavaPlugin
 	}
 }
 ```
-**"%PLAYER_NAME%" is a unique argument, this will make the api capable of completing player names**
+**"%PLAYER_NAME%" is a unique argument, it will make the api capable of completing player names**
 ```java
 public class Example extends JavaPlugin
 {
@@ -82,4 +82,4 @@ public class Example extends JavaPlugin
 	}
 }
 ```
-**last but not least in this situation we have added both regular and a player name argument, the api will start with regular arguments first if there is not any matching arguments then and only then will start looking into players names**
+**last but not least in this situation we have added both regular and a player name argument, the api will start with the regular arguments first if there is not any matching arguments then and only then will start looking into players names**
