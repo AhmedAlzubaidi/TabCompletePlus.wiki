@@ -1,12 +1,12 @@
 **To use the api it's as simple as this**
-
+    
 public class Example extends JavaPlugin
 {
 	@Override
 	public void onEnable()
 	{
-		TabCompletePlus api = TabCompletePlus.getInstance();
-		
+		TabCompletePlus api = TabCompletePlus.getInstance();  
+                
 		CommandData command = new CommandData(getCommand("warp"));
 		
 		CommandArgumentData argument = new CommandArgumentData("java");
@@ -16,7 +16,7 @@ public class Example extends JavaPlugin
 		api.addCommand(command);
 	}
 }
-
+    
 **In the above example the api will complete "/warp ja" to "/warp java"**
 
 public class Example extends JavaPlugin
