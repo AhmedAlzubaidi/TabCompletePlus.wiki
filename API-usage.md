@@ -1,6 +1,6 @@
 **To use the api it's as simple as this**
 
-`public class Example extends JavaPlugin
+public class Example extends JavaPlugin
 {
 	@Override
 	public void onEnable()
@@ -15,11 +15,11 @@
 		
 		api.addCommand(command);
 	}
-}`
+}
 
 **In the above example the api will complete "/warp ja" to "/warp java"**
 
-`public class Example extends JavaPlugin
+public class Example extends JavaPlugin
 {
 	@Override
 	public void onEnable()
@@ -38,11 +38,11 @@
 		
 		api.addCommand(command);
 	}
-}`
+}
 
 **As you can see, you are able to add a sub argument to an already existing argument**
 
-`public class Example extends JavaPlugin
+public class Example extends JavaPlugin
 {
 	@Override
 	public void onEnable()
@@ -57,11 +57,11 @@
 		
 		api.addCommand(command);
 	}
-}`
+}
 
 **"%PLAYER_NAME%" is a unique argument, this will make the api capable of completing player names**
 
-`public class Example extends JavaPlugin
+public class Example extends JavaPlugin
 {
 	@Override
 	public void onEnable()
@@ -80,6 +80,6 @@
 		
 		api.addCommand(command);
 	}
-}`
+}
 
 **last but not least in this situation we have added both regular and a player name argument, the api will start with regular arguments first if there is not any matching arguments then and only then will start looking into players names**
