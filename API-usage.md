@@ -1,4 +1,4 @@
-**To use the api it's as simple as this**
+**To use the API it's as simple as this**
 ```java
 public class Example extends JavaPlugin
 {
@@ -17,7 +17,7 @@ public class Example extends JavaPlugin
 	}
 }
 ```
-**In the above example the api will complete "/warp ja" to "/warp java"**
+**In the above example the API will complete "/warp ja" to "/warp java"**
 ```java
 public class Example extends JavaPlugin
 {
@@ -59,7 +59,7 @@ public class Example extends JavaPlugin
 	}
 }
 ```
-**"%PLAYER_NAME%" is a unique argument, it will make the api capable of completing player names**
+**"%PLAYER_NAME%" is a unique argument, it will make the API capable of completing player names**
 ```java
 public class Example extends JavaPlugin
 {
@@ -82,4 +82,4 @@ public class Example extends JavaPlugin
 	}
 }
 ```
-**last but not least in this situation we have added both regular and a player name argument, the api will start with the regular arguments first if there is not any matching arguments then and only then will start looking into player names**
+**last but not least in this situation we have added both regular and a player name argument, the API will start with the regular arguments first if there is not any matching arguments then and only then will start looking into player names**
