@@ -17,7 +17,7 @@ public class Example extends JavaPlugin
 	}
 }
 ```
-**In the above example the API will complete "/warp ja" to "/warp java"**
+**In the previous example the API will complete "/warp ja" to "/warp java"**
 ```java
 public class Example extends JavaPlugin
 {
