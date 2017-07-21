@@ -1,5 +1,3 @@
-# API Guide
-
 **To use the API it's as simple as this**
 ```java
 public class Example extends JavaPlugin
